@@ -38,10 +38,10 @@
             link: "https://www.linkedin.com/in/rachel-martinez-4a556815b/",
             src: require("../assets/img/svg/social/icons8-linkedin-2.svg")
           },
-          {
-            link: "https://www.facebook.com/rachelmxrtinez",
-            src: require("../assets/img/svg/social/icons8-facebook-1.svg"),
-          },
+          // {
+          //  link: "https://www.facebook.com/rachelmxrtinez",
+          //  src: require("../assets/img/svg/social/icons8-facebook-1.svg"),
+          // },
         ],
       };
     },

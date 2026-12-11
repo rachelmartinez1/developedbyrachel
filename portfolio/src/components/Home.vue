@@ -29,7 +29,7 @@
     },
     data() {
       return {
-        src1: require("../assets/img/slider/home_avatar.jpg"),
+        src1: require("../assets/img/intro/selfie.jpg"),
       };
     },
   };
