@@ -39,19 +39,31 @@
               src="../assets/img/svg/briefcase.svg"
               alt="briefcase"
             />
-            <span class="menu_content">Portfolio</span></a
+            <span class="menu_content">Skills</span></a
+          >
+          <!-- End Skills -->
+          <a
+            v-on:click="activetab = 4"
+            :class="[activetab === 4 ? 'active' : '']"
+          >
+            <img
+              class="svg"
+              src="../assets/img/svg/briefcase.svg"
+              alt="briefcase"
+            />
+            <span class="menu_content">Selected Work</span></a
           >
           <!-- End Portfolio -->
           <!-- <a
-            v-on:click="activetab = 4"
-            :class="[activetab === 4 ? 'active' : '']"
+            v-on:click="activetab = 5"
+            :class="[activetab === 5 ? 'active' : '']"
             ><img class="svg" src="../assets/img/svg/paper.svg" alt="paper" />
             <span class="menu_content">For Fun</span></a
           > -->
           <!-- End News -->
           <a
-            v-on:click="activetab = 5"
-            :class="[activetab === 5 ? 'active' : '']"
+            v-on:click="activetab = 6"
+            :class="[activetab === 6 ? 'active' : '']"
           >
             <img class="svg" src="../assets/img/svg/mail.svg" alt="mail" />
             <span class="menu_content"> Contact</span></a
@@ -77,14 +89,18 @@
             </div>
             <!-- End About tabcontent  -->
             <div v-if="activetab === 3" class="tabcontent">
+              <Skills />
+            </div>
+            <!-- End Skills tabcontent -->
+            <div v-if="activetab === 4" class="tabcontent">
               <Portfolio />
             </div>
             <!-- End Portfolio tabcontent -->
-            <div v-if="activetab === 4" class="tabcontent">
+            <div v-if="activetab === 5" class="tabcontent">
               <News />
             </div>
             <!-- End News tabcontent -->
-            <div v-if="activetab === 5" class="tabcontent">
+            <div v-if="activetab === 6" class="tabcontent">
               <Contact />
             </div>
             <!-- End Contact tabcontent -->
@@ -99,6 +115,7 @@
 <script>
   import Home from "../components/Home";
   import About from "../components/About";
+  import Skills from "../components/Skills";
   import Portfolio from "../components/Portfolio";
   import News from "../components/News";
   import Contact from "../components/Contact";
@@ -106,6 +123,7 @@
     components: {
       Home,
       About,
+      Skills,
       Portfolio,
       News,
       Contact,

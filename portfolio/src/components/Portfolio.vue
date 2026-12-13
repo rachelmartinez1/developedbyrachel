@@ -3,8 +3,8 @@
     <div class="tokyo_tm_title">
       <div class="title_flex">
         <div class="left">
-          <span>Portfolio</span>
-          <h3>Some Projects</h3>
+          <span>Selected Work</span>
+          <h3></h3>
         </div>
         <!-- End Left -->
         <div class="portfolio_filter">
