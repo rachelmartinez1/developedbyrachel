@@ -95,11 +95,11 @@
                     <div class="progress_inner">
                       <span
                         ><span class="label">MySQL</span
-                        ><span class="number">80%</span></span
+                        ><span class="number">83%</span></span
                       >
                       <div class="background">
                         <div class="bar">
-                          <div class="bar_in" style="width:80%"></div>
+                          <div class="bar_in" style="width:83%"></div>
                         </div>
                       </div>
                     </div>
@@ -107,11 +107,11 @@
                     <div class="progress_inner">
                       <span
                         ><span class="label">Python</span
-                        ><span class="number">70%</span></span
+                        ><span class="number">85%</span></span
                       >
                       <div class="background">
                         <div class="bar">
-                          <div class="bar_in" style="width:70%"></div>
+                          <div class="bar_in" style="width:85%"></div>
                         </div>
                       </div>
                     </div>
@@ -119,11 +119,11 @@
                     <div class="progress_inner">
                       <span
                         ><span class="label">JavaScript</span
-                        ><span class="number">75%</span></span
+                        ><span class="number">90%</span></span
                       >
                       <div class="background">
                         <div class="bar">
-                          <div class="bar_in" style="width:75%"></div>
+                          <div class="bar_in" style="width:90%"></div>
                         </div>
                       </div>
                     </div>
@@ -131,11 +131,11 @@
                     <div class="progress_inner">
                       <span
                         ><span class="label">VueJS</span
-                        ><span class="number">70%</span></span
+                        ><span class="number">77%</span></span
                       >
                       <div class="background">
                         <div class="bar">
-                          <div class="bar_in" style="width:70%"></div>
+                          <div class="bar_in" style="width:77%"></div>
                         </div>
                       </div>
                     </div>
@@ -143,11 +143,11 @@
                     <div class="progress_inner">
                       <span
                         ><span class="label">AWS Cloud Computing</span
-                        ><span class="number">60%</span></span
+                        ><span class="number">75%</span></span
                       >
                       <div class="background">
                         <div class="bar">
-                          <div class="bar_in" style="width:60%"></div>
+                          <div class="bar_in" style="width:75%"></div>
                         </div>
                       </div>
                     </div>
@@ -176,17 +176,6 @@
                     <div class="progress_inner">
                       <span
                         ><span class="label">Social (Teamwork, Leadership, Communication)</span
-                        ><span class="number">85%</span></span
-                      >
-                      <div class="background">
-                        <div class="bar">
-                          <div class="bar_in" style="width:85%"></div>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="progress_inner">
-                      <span
-                        ><span class="label">Personal Management</span
                         ><span class="number">90%</span></span
                       >
                       <div class="background">
@@ -197,12 +186,23 @@
                     </div>
                     <div class="progress_inner">
                       <span
-                        ><span class="label">Cognitive (Decision-making, Cognitive Readiness, Task Management)</span
-                        ><span class="number">85%</span></span
+                        ><span class="label">Personal Management</span
+                        ><span class="number">93%</span></span
                       >
                       <div class="background">
                         <div class="bar">
-                          <div class="bar_in" style="width:85%"></div>
+                          <div class="bar_in" style="width:93%"></div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="progress_inner">
+                      <span
+                        ><span class="label">Cognitive (Decision-making, Cognitive Readiness, Task Management)</span
+                        ><span class="number">90%</span></span
+                      >
+                      <div class="background">
+                        <div class="bar">
+                          <div class="bar_in" style="width:90%"></div>
                         </div>
                       </div>
                     </div>
